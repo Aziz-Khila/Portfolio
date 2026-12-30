@@ -12,5 +12,5 @@ export const site = {
   ogImage: "/media/og.jpg",
   formEndpoint: "https://formsubmit.co/ajax/khilaaziz7@gmail.com",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://mohamedazizkhila.vercel.app",
-  stats: { projects: 7, years: 3, clients: 5 },
+  stats: { projects: 10, years: 3, clients: 5 },
 };
