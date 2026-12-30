@@ -175,7 +175,7 @@ export function Resume() {
                 {t("view")}
               </button>
             </Magnetic>
-            <a href={site.cv} download className="label link-underline text-bone">
+            <a href={site.cv} download className="label link-underline -my-3 inline-block py-3 text-bone">
               {t("download")} ↓
             </a>
           </div>

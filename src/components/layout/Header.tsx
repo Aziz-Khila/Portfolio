@@ -151,8 +151,12 @@ export function Header() {
                     >
                       <TransitionLink
                         href={`/#${id}`}
-                        onClick={() => setOpen(false)}
-                        className="display flex items-baseline gap-4 text-[clamp(2.5rem,min(14vw,12svh),6rem)]"
+                        onClick={() => {
+                          // Lenis is stopped while the menu is open; restart it first so the anchor scroll can run.
+                          if (intro.isDone()) scroll.lenis?.start();
+                          setOpen(false);
+                        }}
+                        className="display flex items-baseline gap-4 text-[clamp(2.25rem,min(11.5vw,12svh),6rem)]"
                       >
                         <span className="label text-accent">0{i + 1}</span>
                         {t(id)}

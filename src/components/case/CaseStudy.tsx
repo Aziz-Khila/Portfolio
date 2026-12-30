@@ -76,7 +76,7 @@ export function CaseStudy({ slug }: { slug: string }) {
     <article ref={root}>
       <header className="container-x pb-10 pt-[max(7rem,18vh)]">
         <div className="flex items-center justify-between gap-6">
-          <TransitionLink href="/#work" className="label link-underline text-bone">
+          <TransitionLink href="/#work" className="label link-underline -my-3 inline-block py-3 text-bone">
             ← {t("back")}
           </TransitionLink>
           <span className="label tabular-nums text-mute">

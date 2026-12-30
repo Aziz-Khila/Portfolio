@@ -37,7 +37,7 @@ export function Footer() {
             <ul className="space-y-1">
               {links.map((id) => (
                 <li key={id}>
-                  <TransitionLink href={`/#${id}`} className="link-underline text-bone/80 hover:text-bone">
+                  <TransitionLink href={`/#${id}`} className="link-underline -my-2 inline-block py-2 text-bone/80 hover:text-bone">
                     {tNav(id)}
                   </TransitionLink>
                 </li>
@@ -49,19 +49,19 @@ export function Footer() {
             <p className="label mb-3">Social</p>
             <ul className="space-y-1">
               <li>
-                <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="link-underline text-bone/80 hover:text-bone">
+                <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="link-underline -my-2 inline-block py-2 text-bone/80 hover:text-bone">
                   LinkedIn
                 </a>
               </li>
               {site.github && (
                 <li>
-                  <a href={site.github} target="_blank" rel="noopener noreferrer" className="link-underline text-bone/80 hover:text-bone">
+                  <a href={site.github} target="_blank" rel="noopener noreferrer" className="link-underline -my-2 inline-block py-2 text-bone/80 hover:text-bone">
                     GitHub
                   </a>
                 </li>
               )}
               <li>
-                <a href={`mailto:${site.email}`} className="link-underline text-bone/80 hover:text-bone">
+                <a href={`mailto:${site.email}`} className="link-underline -my-2 inline-block py-2 text-bone/80 hover:text-bone">
                   Email
                 </a>
               </li>
@@ -78,7 +78,7 @@ export function Footer() {
             <button
               type="button"
               onClick={() => scrollToTarget(0)}
-              className="label link-underline text-bone"
+              className="label link-underline -my-2 inline-block py-2 text-bone"
             >
               {t("top")} ↑
             </button>
